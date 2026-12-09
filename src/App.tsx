@@ -566,6 +566,7 @@ export default function App() {
               setSelectedTaskId(null);
             }}
             className="text-[18px] font-semibold tracking-[-0.02em] text-[#19211C] dark:text-[#E6EBE7] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1F6F54] rounded-md"
+            aria-label="Kanso home — return to today's tasks"
           >
             Kanso
           </button>
